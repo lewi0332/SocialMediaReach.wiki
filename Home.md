@@ -30,7 +30,7 @@ To get started we need to import data from a csv file and add column headers to 
 ### Multicollinearity Of Features
 Next we look at full correlation. The test here is to make sure that any two of our variables aren't so correlated that they account for the same effect on the dependent variable.
 
-1. Create scatter plots of each independent variable against the dependent variable, reach, to see if there is an obvious correlation in the data. 
+1. Create scatter plots of each independent variable against the dependent variable, 'reach', to see if there is an obvious correlation in the data. 
 
 ![likes to reach correlation ](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_likes_correlation.png?raw=true)
 ![followers to reach correlation](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_followers_correlation.png?raw=true)
@@ -52,7 +52,7 @@ Given this view we can see that none of our features are more correlated than .7
 
 --- 
 
-## Trial 1 - Minimal cleaning of outliers. 
+## Trial 1 - Minimal cleaning of outliers
 
 In this first pass, we will perform some minimal cleaning of the data to remove outliers and attempt to fit a multi-variable regression line. 
 
@@ -80,7 +80,7 @@ We used our new linear regression model to calculate a predicted reach for our d
 
 We did a minimal amount of cleaning and saw some decent accuracy, but our Root Mean Squared Error was dramatically off. Additionally, all values near the low end will produce a negative value as the intercept is far below zero. Intuitively it is impossible for a user with 500 followers to have negative reach. We believe our data might need to be more normally distributed. To try this we will perform a logarithmic transformation of the values before testing the model. 
 
-## Trial 2 - Logarithmic Transformation of Values. 
+## Trial 2 - Logarithmic Transformation of Values 
 
 After an initial trial of exploring the data and cleaning it up. We decided to do a log transformation and scale the data.
 
@@ -220,19 +220,21 @@ Label encoding of our comments feature created a scatterplot that seemed to be a
 
 --- 
 
-# Once Again, from the Beginning. 
+# Once Again, from the Beginning
 
 Until now we have not had great success with our model predicting our dependent variable. So, we started again from the beginning with a deeper data exploration.  
 
 **Further exploration:**
-- Outliers are more complicated than previously imagined. In removing data that was either very large or very small we may have been removing points that fell very accurately in our prediction.  What we discovered in a deeper exploration is that the real outliers are items that violate a ratio of variables. 
--Having 2,000 comments on a post is not strange if that post is from a user with 250,000 followers. However if a person with only 20 followers had that same amount of comments, that would violate normality. 
-- Understanding how Instagram's platform and algorithm works allows for these very unnatural results. Additionally, for this model we are not looking to account for these types of occurrences. 
+* We discovered outliers are more complicated than previously imagined. In removing data that was either very large or very small we may have been removing points that fell very accurately into our prediction but were on a much higher scale. The real outliers are items that violate a *ratio* of variables. 
+
+* Having 2,000 comments on a post is not strange if that post is from a user with 250,000 followers. However if a person with only 20 followers had that same amount of comments, that would violate normality. 
+
+* Understanding how Instagram's platform and algorithm works allows for these very unnatural results. Additionally, for this model we are not looking to account for these types of occurrences. 
 
 **Remove outliers by Ratio:**
-- Understand that this technique may not be ideal, but in this instance our data is not naturally occurring. Instagram's algorithm artificially suppresses or boosts posts skewing our input data.  
-- Test for combinations of variable ratios that would not be logical (1mil followers, 10 likes). 
-- Remove rations in a manner that is symmetrical and uniform from all three features to maintain even variability of the remaining data.
+* Understand that this technique may not be ideal, but in this instance our data is not naturally occurring. Instagram's algorithm artificially suppresses or boosts posts skewing our input data.  
+* Test for combinations of variable ratios that would not be logical (1mil followers, 10 likes). 
+* Remove rations in a manner that is symmetrical and uniform from all three features to maintain even variability of the remaining data.
 
 # Final Trial - Remove outliers using a relational measure.
 
