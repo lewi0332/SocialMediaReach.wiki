@@ -6,6 +6,7 @@ Flatiron School - NYC
 ## Data Science Immersive - Jan 28th, 2019 Cohort
 ---
 ## Contributors - [Marc Schneider](https://github.com/MarcSchneider71), [Rene Ventura](https://github.com/rvent) and [Derrick Lewis](https://github.com/lewi0332)
+
 ---
 
 The requirements of this project are to collect data, store them in either a Pandas dataframe or database, conduct exploratory analysis, and conduct hypothesis testing using the linear models.
