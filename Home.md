@@ -9,7 +9,7 @@ Flatiron School - NYC
 
 ---
 
-The requirements of this project are to collect data, store them in either a Pandas dataframe or database, conduct exploratory analysis, and conduct hypothesis testing using the linear models.
+The requirements of this project are to collect data, store them in either a Pandas dataframe or database, conduct exploratory analysis, and conduct hypothesis testing using linear models.
 
 Marc Schneider, Rene Ventura and Derrick Lewis collaborated on this project. 
 
