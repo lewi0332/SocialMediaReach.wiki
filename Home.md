@@ -15,7 +15,7 @@ Marc Schneider, Rene Ventura and Derrick Lewis collaborated on this project.
 
 # True Reach Estimator
 
-We have been asked to build a predictive model that will estimate the reach of an Instagram post. This data is accessible through the business API, but in Q1 2018 Instagram blocked marketing teams from this endpoint. We are able to collect a sample of this data to see if the are working correlations between current public data and the true reach/impressions that were previously available.
+We have been asked to build a predictive model that will estimate the 'Reach' of an Instagram post. This data is accessible through the business API, but in Q1 2018 Instagram blocked marketing teams from this endpoint. We are able to collect a sample of this data to see if the are working correlations between current public data and the true reach / impressions that were previously available.
 
 Data: the CSV that we have, contains one year of data from 5,000 Influencer Level Instagram users. Influencer level indicates that these users are intending their channel to be viewed as a valuable content medium for advertisers.  
 
