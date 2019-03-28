@@ -33,22 +33,22 @@ Next we look at full correlation. The test here is to make sure that any two of 
 1. Create scatter plots of each independent variable against the dependent variable, 'reach', to see if there is an obvious correlation in the data. 
 
 ![likes to reach correlation ](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_likes_correlation.png?raw=true)
-![followers to reach correlation](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_followers_correlation.png?raw=true)
-![comments to reach correlation](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_comments_correlation.png?raw=true)
+![followers to reach correlation](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/01_followers_correlation.png?raw=true)
+![comments to reach correlation](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/01_comments_correlation.png?raw=true)
 
 These plots allow us to see that there are outliers and noise in our data. We will use this to set conditions on the data to eliminate outliers.
 
 2. Create a correlation matrix to check how our independent variables are correlated to each other. Should any two variables be too directly correlated, we will need to exclude it. 
 
-![correlation test of features](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_feature_correlation.png?raw=true)
+![correlation test of features](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/01_feature_correlation.png?raw=true)
 
-![heat map of correlation of features](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_initial_feature_correlation.png?raw=true)
+![heat map of correlation of features](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/01_initial_feature_correlation.png?raw=true)
 
 Given this view we can see that none of our features are more correlated than .75. Which is to say that all of our features are acceptable to use. 
 
 3. Interactions
 
-![Scatter plot of our three features](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_interactions.png?raw=true)
+![Scatter plot of our three features](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/01_interactions.png?raw=true)
 
 --- 
 
@@ -74,7 +74,7 @@ Ordinary Least Squares summary table:
 
 We used our new linear regression model to calculate a predicted reach for our data. Below we have a histogram plot showing the accuracy of the results. 
 
-![prediction histogram for initial trial](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/01_predict_hist.png?raw=true)
+![prediction histogram for initial trial](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/01_predict_hist.png?raw=true)
 
 **Summary of Trial 1** - Initial Trial 
 
@@ -127,7 +127,7 @@ Ordinary Least Squares summary table:
 
 We used our new linear regression model to calculate a predicted reach for our data. Below we have a histogram plot showing the accuracy of the results. 
 
-![curvilinear accuracy histogram](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/03_predict_hist.png?raw=true)
+![curvilinear accuracy histogram](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/03_predict_hist.png?raw=true)
 
 
 **Summary of Trial 3** - Curvilinear Trial:
@@ -158,7 +158,7 @@ Ordinary Least Squares summary table:
 
 We used our new linear regression model to calculate a predicted reach for our data. Below we have a histogram plot showing the accuracy of the results. 
 
-![04 group by prediction histogram](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/04_predict_hist.png?raw=true)
+![04 group by prediction histogram](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/04_predict_hist.png?raw=true)
 
 **Summary of Trial 4** - Group-By Trial:
 
@@ -195,9 +195,9 @@ In previous trials, the coefficient of our 'comments' feature was often negative
 Label encoding will allow us to assign bins to the data and weight them appropriately. We will use this to transform the coefficient and potentially help our regression become less sensitive to the 'comments' field.
 To begin, we will use data that has already been grouped by user. There is a single row for each instagram user and the data that follows is the mean of the combined values.
 
-![Bins](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/06_bins.png?raw=true)
+![Bins](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/06_bins.png?raw=true)
 
-![correlation of comments after bins](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/06_coor_bins.png?raw=true)
+![correlation of comments after bins](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/06_coor_bins.png?raw=true)
 
 Ordinary Least Squares summary table: 
 
@@ -212,7 +212,7 @@ Ordinary Least Squares summary table:
 
 We used our new linear regression model to calculate a predicted reach for our data. Below we have a histogram plot showing the accuracy of the results. 
 
-![Prediction with label encoding](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/06_predict_hist.png?raw=true)
+![Prediction with label encoding](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/06_predict_hist.png?raw=true)
 
 **Summary of Trial 6** - Label Encoding
 
@@ -250,11 +250,11 @@ Process:
 work with users that have 0-10k followers.
 Change the confidence interval to 10% or 90%.
 
-![08 follower corr](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/08_fol_corr.png?raw=true)
+![08 follower corr](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/08_fol_corr.png?raw=true)
 
-![liks corr](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/08_likes_corr.png?raw=true)
+![liks corr](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/08_likes_corr.png?raw=true)
 
-![08 comments corr](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/08_com_corr.png?raw=true)
+![08 comments corr](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/08_com_corr.png?raw=true)
 
 Ordinary Least Squares summary table: 
 
@@ -269,11 +269,11 @@ Ordinary Least Squares summary table:
 
 We used our linear regression model to calculate a predicted reach for our data. Below we have a histogram plot showing the accuracy of the results against just the training data. 
 
-![accuracy of model against training data](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/08_predict_train.png?raw=true)
+![accuracy of model against training data](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/08_predict_train.png?raw=true)
 
 - Finally this model seemed good enough to test our accuracy method against an unedited test set of data which was removed before our model was fit:  
 
-![accuracy of model against test set](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/graph_images/08_predict_test.png?raw=true)
+![accuracy of model against test set](https://github.com/lewi0332/SocialMediaReach/blob/master/graph_images/08_predict_test.png?raw=true)
 
 **Summary of eliminating outliers by relationship:**
 This method has given us the most accurate results, abeit obvious as we have stronghanded the outlier data. We have decided to move forward with this process of removing outliers by ratio to reach. We will keep the cuts symetric and unifrom.
@@ -286,15 +286,15 @@ Next we take this process one step further by grouping our users by their follow
 
 As a simple test we broke our data into 5 groups with equal volume of variables. However, this creates wider ranges of users as the follower count grows. Meaning there are as many accounts between 1-5,000 as there are between 25,000-65,000.  The difference in range creates slightly different accuracy between groups. If we had more data we could set groups at uniform range. 
 
-[Final Reach Estimate 1 - 5,000 Followers](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/reach_est_1_5k.ipynb)
+[Final Reach Estimate 1 - 5,000 Followers](https://github.com/lewi0332/SocialMediaReach/blob/master/reach_est_1_5k.ipynb)
 
-[Final Reach Estimate 5,000 - 12,500 Followers](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/reach_est_5k_12.5k.ipynb)
+[Final Reach Estimate 5,000 - 12,500 Followers](https://github.com/lewi0332/SocialMediaReach/blob/master/reach_est_5k_12.5k.ipynb)
 
-[Final Reach Estimate 12,500 - 25,000 Followers](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/reach_est_12.5k_25k.ipynb)
+[Final Reach Estimate 12,500 - 25,000 Followers](https://github.com/lewi0332/SocialMediaReach/blob/master/reach_est_12.5k_25k.ipynb)
 
-[Final Reach Estimate 25,000 - 65,000 Followers](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/reach_est_25k_65k.ipynb)
+[Final Reach Estimate 25,000 - 65,000 Followers](https://github.com/lewi0332/SocialMediaReach/blob/master/reach_est_25k_65k.ipynb)
 
-[Final Reach Estimate 65,000 and Greater Followers ](https://github.com/MarcSchneider71/SocialMediaReach/blob/master/reach_est_65k_greater.ipynb)
+[Final Reach Estimate 65,000 and Greater Followers ](https://github.com/lewi0332/SocialMediaReach/blob/master/reach_est_65k_greater.ipynb)
 
 ## Results: 
 - We have produced a model that might be useful. However it does not meet the accuracy requirements.
